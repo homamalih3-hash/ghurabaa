@@ -1,0 +1,15 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "audio"
+    label: "الصوتيات"
+    folder: "src/data"
+    create: true
+    fields:
+      - { label: "العنوان", name: "title", widget: "string" }
+      - { label: "ملف الصوت", name: "audioUrl", widget: "file" }

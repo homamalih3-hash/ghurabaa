@@ -1,0 +1,6 @@
+{
+  "name": "غرباء",
+  "description": "تطبيق إسلامي رائد لنشر المحاضرات الصوتية والمرئية، الأخبار العاجلة، المكتبة المصنفة، إمكانية الاستماع بدون إنترنت، ونظام حماية ودعم تقني 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
